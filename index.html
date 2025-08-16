@@ -1,0 +1,748 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phottun - The World’s First Quantum-Hardened Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header-section {
+  background-color: var(--color-black);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 64px;
+}
+.logo img {
+  width: 84px;
+  height: 32px;
+  display: block;
+}
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-links a {
+  font-size: 18px;
+  line-height: 27px;
+  color: var(--color-white);
+  transition: opacity 0.3s;
+}
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 1024px) {
+  .header-container {
+    padding: 0 32px;
+  }
+  .nav-links {
+    gap: 20px;
+  }
+  .nav-links a {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 880px) {
+  .nav-links {
+    display: none; /* In a real project, this would be a hamburger menu */
+  }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  background-color: var(--color-black);
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 80px;
+}
+.hero-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 84px;
+  line-height: 1;
+  letter-spacing: -0.84px;
+  color: var(--color-white);
+  max-width: 768px;
+}
+.hero-subtitle {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-white);
+  max-width: 768px;
+}
+.hero-image {
+  width: 100%;
+  max-width: 1280px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 60px;
+  }
+  .hero-subtitle {
+    font-size: 18px;
+  }
+  .hero-content {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 48px;
+  }
+  .hero-subtitle {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:problem */
+.problem-section {
+  background-color: var(--color-dark-bg-2);
+}
+.two-column-layout {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.content-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.section-heading {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.48px;
+  color: var(--color-white);
+}
+.section-text {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-white);
+}
+.icon-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.icon-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--color-white);
+}
+.icon-list img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.image-column {
+  flex: 1;
+}
+.feature-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .two-column-layout {
+    flex-direction: column;
+    gap: 60px;
+  }
+}
+
+/* CSS for section section:solution */
+.solution-section {
+  background-color: var(--color-white);
+}
+.two-column-layout.reverse {
+  flex-direction: row-reverse;
+}
+.section-heading-dark {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.48px;
+  color: var(--color-text-dark);
+}
+.section-text-dark {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-text-dark);
+}
+.icon-list-dark {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.icon-list-dark li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--color-text-dark);
+}
+.icon-list-dark img {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+  .two-column-layout.reverse {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:who-we-serve */
+.who-we-serve-section {
+  background-color: var(--color-black);
+}
+
+/* CSS for section section:why-now */
+.why-now-section {
+  background-color: var(--color-dark-bg-1);
+}
+.why-now-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.why-now-title-block {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 768px;
+}
+.why-now-title {
+  font-family: var(--font-heading);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.why-now-subtitle {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  width: 100%;
+  max-width: 1280px;
+}
+.card {
+  background-color: var(--color-dark-bg-2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+}
+.card-reverse {
+  flex-direction: row-reverse;
+}
+.card-content {
+  flex: 1;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+.card-content h3 {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.48px;
+}
+.card-content p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.card-image {
+  flex: 1;
+  min-width: 50%;
+}
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .card, .card-reverse {
+    flex-direction: column;
+  }
+  .card-image {
+    min-width: 100%;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-now-title {
+    font-size: 48px;
+  }
+  .card-content h3 {
+    font-size: 36px;
+  }
+  .card-content p {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:about */
+.about-section {
+  background-color: var(--color-gray-bg);
+}
+.about-container {
+  display: flex;
+  justify-content: flex-start;
+}
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 560px;
+}
+.about-text {
+  font-size: 20px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+.about-text strong {
+  font-weight: 700;
+}
+
+/* CSS for section section:cta */
+.cta-section {
+  background-color: var(--color-white);
+}
+.cta-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  max-width: 832px; /* 768px content + 64px padding */
+}
+.cta-heading {
+  font-family: var(--font-heading);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.6px;
+  color: var(--color-text-dark);
+}
+.cta-text {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-text-dark);
+}
+
+@media (max-width: 768px) {
+  .cta-heading {
+    font-size: 48px;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-section {
+  background-color: var(--color-black);
+}
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact-grid {
+  display: flex;
+  gap: 80px;
+}
+.contact-title {
+  flex-basis: 700px;
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.contact-details {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 8px;
+}
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.contact-item img {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-info h3 {
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.26px;
+}
+.contact-info p, .contact-info a {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.contact-info a {
+  text-decoration: underline;
+}
+.contact-image {
+  width: 100%;
+  max-width: 1280px;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 1024px) {
+  .contact-grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .contact-title {
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: 48px;
+  }
+  .contact-info h3 {
+    font-size: 22px;
+  }
+  .contact-info p, .contact-info a {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer-section {
+  background-color: var(--color-black);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer-logo img {
+  width: 84px;
+  height: 32px;
+}
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+.footer-nav a {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.footer-divider {
+  width: 100%;
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 0;
+}
+.footer-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.copyright, .footer-legal-links a {
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer-legal-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="header-section">
+  <div class="header-container">
+    <a href="#" class="logo">
+      <img src="images/b95ea3b48332b2da59d38a17129c9bba5d218475.png" alt="Company Logo">
+    </a>
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#solution">Solutions</a></li>
+        <li><a href="#who-we-serve">Who We Serve</a></li>
+        <li><a href="#why-now">Why Now</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+      <a href="#contact" class="button button-secondary">Contact Us</a>
+    </nav>
+  </div>
+</header>
+<section id="hero" class="section hero-section">
+  <div class="container hero-content">
+    <h1 class="hero-title">The World’s First<br>Quantum-Hardened Network</h1>
+    <p class="hero-subtitle">Your data is already under attack.<br>AI and quantum computers are tearing through old encryption.<br><br>Firewalls, VPNs, and passwords? Dead on arrival.<br><br>Phottun is building the next layer of the internet,<br>a communication system that even quantum computers can’t crack.</p>
+    <img src="images/e49b3625cd03885a2f9c601741357e8e8e02a64e.png" alt="Futuristic cityscape with light trails representing data networks" class="hero-image">
+  </div>
+</section>
+<section id="problem" class="section problem-section">
+  <div class="container two-column-layout">
+    <div class="content-column">
+      <h2 class="section-heading">The Problem</h2>
+      <p class="section-text">Quantum and AI don’t just break passwords, they turn every stored conversation, transaction, and signal into open prey.</p>
+      <ul class="icon-list">
+        <li><img src="images/9204_62803.svg" alt="Robot icon"><span>Hackers can record everything today and crack it tomorrow.</span></li>
+        <li><img src="images/9204_62807.svg" alt="Guardian icon"><span>Governments, banks, satellites, all exposed.</span></li>
+        <li><img src="images/9204_62811.svg" alt="Broken encryption icon"><span>Encryption as we know it is collapsing.</span></li>
+      </ul>
+    </div>
+    <div class="image-column">
+      <img src="images/fec8878fbbb5ac969ab6efcffcfd15ab6d912f9b.png" alt="Silhouettes of figures in a vast, dark digital landscape with code walls" class="feature-image">
+    </div>
+  </div>
+</section>
+<section id="solution" class="section solution-section">
+  <div class="container two-column-layout reverse">
+    <div class="content-column">
+      <h2 class="section-heading-dark">The Solution</h2>
+      <p class="section-text-dark">Phottun makes your data untouchable.<br><br>Our network fuses quantum and classical channels so information stays locked, even against the most advanced threats.</p>
+      <ul class="icon-list-dark">
+        <li><img src="images/9204_62863.svg" alt="Lock icon"><span>Light as the Lock: We secure keys with photons, impossible to copy, impossible to intercept.</span></li>
+        <li><img src="images/9204_62867.svg" alt="AQ icon"><span>10–100x Cleaner Signals: Noise-free quantum transmission that actually works at scale.</span></li>
+        <li><img src="images/9204_62871.svg" alt="Wifi channel icon"><span>Dual-Layer Channels: Classical data + quantum keys moving together, no extra pipes required.</span></li>
+      </ul>
+    </div>
+    <div class="image-column">
+      <img src="images/50116c85b4a5fc776786f3c03f96f377b2cd2c9e.png" alt="Abstract image of intersecting light beams representing data channels" class="feature-image">
+    </div>
+  </div>
+</section>
+<section id="who-we-serve" class="section who-we-serve-section">
+  <div class="container two-column-layout">
+    <div class="content-column">
+      <h2 class="section-heading">Who Needs Phottun</h2>
+      <p class="section-text">The first to fall will be the biggest targets.<br><br>That’s why Phottun is built for:</p>
+      <ul class="icon-list">
+        <li><img src="images/9204_62915.svg" alt="Cell tower icon"><span>Telecoms building the future backbone</span></li>
+        <li><img src="images/9204_62919.svg" alt="Network intelligence icon"><span>Defense & Intelligence securing missions in the sky and space</span></li>
+        <li><img src="images/9204_62923.svg" alt="Finance mode icon"><span>Finance & Crypto where one breach = billions lost</span></li>
+        <li><img src="images/9204_62927.svg" alt="Crisis alert icon"><span>Critical Infrastructure power grids, airports, smart cities</span></li>
+      </ul>
+    </div>
+    <div class="image-column">
+      <img src="images/ff58ec917e588bbcfd23ac936c8caa03228862a2.png" alt="Montage of images showing telecommunications, satellite, finance, and infrastructure" class="feature-image">
+    </div>
+  </div>
+</section>
+<section id="why-now" class="section why-now-section">
+  <div class="container why-now-container">
+    <div class="why-now-title-block">
+      <h2 class="why-now-title">Why Now</h2>
+      <p class="why-now-subtitle">Quantum decryption isn’t a “someday” threat.<br>It’s countdown-to-zero.<br><br>Phottun is the only stack that locks the door before it’s kicked in.</p>
+    </div>
+    <div class="cards-container">
+      <article class="card">
+        <div class="card-content">
+          <h3>Why The Stakes</h3>
+          <p>Every breach isn’t just numbers on a screen, it’s grounded fleets, frozen accounts, and exposed missions. The cost of failure is counted in billions and national security.</p>
+        </div>
+        <div class="card-image">
+          <img src="images/e521fb8e37bdf630e3338e5b86f27e629e55b7da.png" alt="A glowing red world map showing interconnected threats">
+        </div>
+      </article>
+      <article class="card card-reverse">
+        <div class="card-content">
+          <h3>The Gap</h3>
+          <p>Legacy encryption wasn’t built for AI or quantum. Hackers don’t need to guess passwords anymore, they can tear through the math itself. The old playbook is obsolete.</p>
+        </div>
+        <div class="card-image">
+          <img src="images/8a83e39b313741620017353110dcbc3afafa42e7.png" alt="Broken and rusted padlocks shattering apart">
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-content">
+          <h3>The Shift</h3>
+          <p>Security must evolve from “hard to hack” to impossible to steal. Phottun makes that shift real, sealing networks at the photon level, where attacks can’t even begin.</p>
+        </div>
+        <div class="card-image">
+          <img src="images/80d0dc32c2e0f83867021fb698e319fe251a8a92.png" alt="Glowing, secure digital padlocks on a wet surface">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="about" class="section about-section">
+  <div class="container about-container">
+    <div class="about-content">
+      <h2 class="section-heading">About Phottun</h2>
+      <div class="about-text">
+        <p><strong>Our Story</strong><br>The internet was never built for a world with AI and quantum computers. Traditional encryption is collapsing, and with it, the security of governments, banks, and critical infrastructure.</p>
+        <p>Phottun was founded to build what comes next, a communication layer designed for the post-encryption era.</p>
+        <p><strong>Our Mission</strong><br>To secure humanity’s most critical data by fusing quantum and classical networks into an unbreakable system that protects every signal, everywhere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="cta" class="section cta-section">
+  <div class="container cta-container">
+    <h2 class="cta-heading">The Next Breach Will Be Quantum.</h2>
+    <p class="cta-text">With Phottun, it won’t be yours. Secure today. Secure tomorrow.</p>
+    <a href="#contact" class="button button-primary">Contact</a>
+  </div>
+</section>
+<section id="contact" class="section contact-section">
+  <div class="container contact-container">
+    <div class="contact-grid">
+      <h2 class="contact-title">Get in Touch</h2>
+      <div class="contact-details">
+        <div class="contact-item">
+          <img src="images/9204_62627.svg" alt="Email icon">
+          <div class="contact-info">
+            <h3>Email</h3>
+            <a href="mailto:founder@phottun.com">founder@phottun.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <img src="images/9204_62632.svg" alt="Phone icon">
+          <div class="contact-info">
+            <h3>Let’s Talk</h3>
+            <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <img src="images/9204_62637.svg" alt="Location icon">
+          <div class="contact-info">
+            <h3>Where We Build</h3>
+            <p>Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img src="images/4a59894fd8f89904acd726e86427b1bd8105e91d.png" alt="Abstract network graphic showing two hands connecting" class="contact-image">
+  </div>
+</section>
+<footer id="footer" class="footer-section">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <a href="#" class="footer-logo">
+        <img src="images/b95ea3b48332b2da59d38a17129c9bba5d218475.png" alt="Phottun Logo">
+      </a>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#who-we-serve">Who We Serve</a>
+        <a href="#why-now">Why Now</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p class="copyright">© 2025 Phottun. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
